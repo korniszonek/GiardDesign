@@ -1,0 +1,75 @@
+.projects-section {
+    @apply bg-brand-bg pt-[120px] pb-[44px] relative;
+}
+
+.projects-header-container {
+    @apply max-w-[1440px] mx-auto px-6 md:px-12 lg:px-[88px];
+}
+
+.projects-header {
+    @apply mb-12 lg:mb-16 text-left;
+}
+
+.projects-subtitle {
+    @apply text-brand-green font-inter text-[12px] font-normal block mb-4;
+}
+
+.projects-title {
+    @apply text-[36px] sm:text-[48px] leading-[1.15] font-medium font-montserrat text-[#1F2937] mb-6 tracking-tight;
+}
+
+.projects-title-italic {
+    @apply italic font-inter font-medium;
+}
+
+.projects-wrapper {
+    @apply transition-[max-height] duration-1000 ease-in-out relative;
+}
+
+.projects-masonry {
+    @apply w-full columns-1 sm:columns-2 lg:columns-3 gap-6 lg:gap-10;
+}
+
+.projects-item {
+    @apply break-inside-avoid relative overflow-hidden cursor-pointer shadow-sm hover:shadow-xl transition-all duration-500 mb-6 lg:mb-10;
+}
+
+.projects-item img {
+    @apply w-full h-auto object-cover transition-transform duration-[600ms] group-hover:scale-[1.03];
+}
+
+.projects-gradient-mask {
+    @apply absolute bottom-0 left-0 w-full flex items-end justify-center pb-12 pointer-events-none;
+    height: 800px;
+    background: linear-gradient(0deg, #DCC1AB 0%, rgba(214, 183, 158, 0) 100%);
+}
+
+.projects-expand-btn {
+    @apply pointer-events-auto inline-flex items-center gap-3 border border-brand-dark text-brand-dark bg-transparent rounded-full px-8 py-3.5 text-sm sm:text-base font-medium transition-all duration-300 cursor-pointer;
+}
+
+.fade-enter-active,
+.fade-leave-active {
+    transition: opacity 0.6s ease-in-out;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+    opacity: 0;
+}
+/* waterdrop na przycisku rozwiń */
+@keyframes ping-slow {
+    0% {
+        transform: scale(1);
+        opacity: 0.4;
+    }
+    30%,
+    100% {
+        transform: scale(1.8);
+        opacity: 0;
+    }
+}
+
+.animate-ping-slow {
+    animation: ping-slow 4s cubic-bezier(0, 0, 0.2, 1) infinite;
+}

@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+
+@theme{
+    /* paleta kolorów */
+    --color-brand-bg: #DCC1AB; /* Kremowy background */
+    --color-brand-green: #1E5631; /* Hero green */
+    --color-brand-green-hover: #164224;
+    --color-brand-dark: #1C1C1C; /* Czarny */
+    --color-brand-card: #FFFFFF;
+    --color-oferta-bg: #F5F0EC;
+
+    /* czcionki */
+    --font-inter: 'Inter', sans-serif;
+    --font-montserrat: 'Montserrat', sans-serif;
+}
+
+@import "./hero.css";
+@import "./navi.css";
+@import "./oferta.css";
+@import "./ofirmie.css";
+@import "./realizacje.css";
+@import "./instagram.css";
+@import "./footer.css";
+
+body {
+    @apply font-inter;
+    background-color: var(--color-brand-bg);
+    color: var(--color-brand-dark);
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section,
+footer {
+    scroll-margin-top: 80px;
+}
+
+
+

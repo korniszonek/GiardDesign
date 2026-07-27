@@ -1,0 +1,66 @@
+.navi-header {
+    @apply fixed top-0 left-0 w-full h-[80px] bg-white z-50 transition-transform duration-300 border-b border-gray-100 font-inter;
+}
+
+.navi-container {
+    @apply w-full max-w-[1240px] mx-auto h-full px-6 lg:px-0 flex items-center justify-between;
+}
+
+.navi-logo {
+    @apply text-xl md:text-2xl tracking-tight text-brand-dark hover:opacity-80 transition-opacity;
+}
+
+.navi-links {
+    @apply hidden md:flex items-center gap-8 lg:gap-10 text-sm md:text-base font-normal text-brand-dark h-full whitespace-nowrap;
+}
+
+.navi-link {
+    @apply flex items-center gap-1.5 cursor-pointer h-full text-brand-dark hover:text-brand-green transition-colors duration-300;
+}
+
+.navi-link-text {
+    @apply relative py-1;
+}
+
+.navi-link-text::after {
+    content: '';
+    @apply absolute left-0 bottom-0 w-0 h-[2px] bg-brand-green transition-all duration-300 ease-out;
+}
+
+.navi-link:hover .navi-link-text::after {
+    @apply w-full;
+}
+
+.navi-dropdown {
+    @apply absolute top-[60px] left-0 w-[240px] bg-white shadow-[0_15px_40px_rgb(0,0,0,0.08)] py-2 border-t-4 border-t-brand-green transition-all duration-300;
+}
+
+.navi-dropdown-item {
+    @apply block px-6 py-3.5 text-sm font-medium text-brand-dark hover:bg-[#F8F6F5] hover:text-brand-green transition-all duration-200 border-b border-gray-50 last:border-none;
+}
+
+.navi-search-btn {
+    @apply p-2 rounded-full hover:bg-gray-50 transition-colors cursor-pointer;
+}
+
+.navi-mobile-toggle {
+    @apply md:hidden p-2 text-brand-dark focus:outline-none cursor-pointer;
+}
+
+.navi-mobile-menu {
+    @apply fixed inset-x-0 top-[80px] bg-white/85 backdrop-blur-md border-b border-gray-100/50 p-6 flex flex-col md:hidden shadow-lg z-40 h-[calc(100vh-80px)] overflow-y-auto;
+}
+
+.navi-mobile-link {
+    @apply text-xl font-medium text-brand-dark hover:text-brand-green transition-colors py-4 border-b border-black/5;
+}
+
+.fade-enter-active,
+.fade-leave-active {
+    transition: opacity 0.3s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+    opacity: 0;
+}

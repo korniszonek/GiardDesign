@@ -1,0 +1,47 @@
+.about-section {
+    @apply relative w-full bg-brand-green min-h-[600px] lg:min-h-[720px] overflow-hidden;
+}
+
+.about-image-wrapper {
+    @apply w-full h-[350px] sm:h-[450px] lg:h-full lg:w-1/2 lg:absolute lg:left-0 lg:top-0 lg:bottom-0 overflow-hidden;
+}
+
+.about-container {
+    @apply w-full max-w-[1440px] mx-auto px-6 md:px-12 lg:px-[88px];
+}
+
+.about-grid {
+    @apply grid grid-cols-1 lg:grid-cols-2 min-h-[600px] lg:min-h-[720px];
+}
+
+.about-content-wrapper {
+    @apply flex items-center justify-start py-12 lg:py-20 lg:pl-[64px] text-white;
+}
+
+.about-content {
+    @apply max-w-[596px] w-full text-left pl-6 sm:pl-8 lg:pl-[96px];
+}
+
+.about-subtitle {
+    @apply font-inter text-[12px] font-normal block mb-4 tracking-normal;
+}
+
+.about-title {
+    @apply font-montserrat text-3xl sm:text-[48px] leading-[1.15] font-normal mb-6 tracking-tight;
+}
+
+.about-title-italic {
+    @apply font-inter italic font-normal;
+}
+
+.about-description {
+    @apply font-inter text-base leading-[1.5] font-normal opacity-90 mb-[72px];
+}
+
+.about-btn {
+    @apply inline-flex items-center gap-3 border border-white rounded-full px-8 py-3.5 text-sm sm:text-base font-medium transition-all duration-300 hover:bg-white hover:text-brand-green cursor-pointer;
+}
+
+.about-btn-arrow {
+    @apply w-5 h-5 transition-transform duration-300 group-hover:translate-x-1.5;
+}

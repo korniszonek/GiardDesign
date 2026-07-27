@@ -1,42 +1,60 @@
-# vue-project
+## GiardDesign
 
-This template should help get you started developing with Vue 3 in Vite.
+Strona reprezentatywna dla firmy GiardDesign, zajmującej się aranżacją oraz modernizacją ogrodów.
+Projekt potraktowałem jako szansę na zapoznanie się z frameworkiem Vue oraz z Tailwindem
 
-## Recommended IDE Setup
+---
+## Wygląd strony
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+![Strona poprawnie skaluję się zarówno na telefonach, jak i na desktopach](screenshots/mobile1.png)
 
-## Recommended Browser Setup
+![Zaiplementowano wyszukiwarke](screenshots/searchbox.png)
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+![Układ zakładki oferty + efekt hover na karcie](screenshots/oferta.png)
 
-## Type Support for `.vue` Imports in TS
+![Galeria stworzona z pomocą Vue Easy Lightbox](screenshots/gallery.png)
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+![Rozwijane menu w widoku mobilnym](screenshots/hamburger.png)
 
-## Customize configuration
+---
+## Technologie użyte w projekcie
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+### Framework JavaScript
+- Vue 3 + TypeScript
 
-## Project Setup
+### Framework Css
+- Tailwind
 
-```sh
+### Inne (biblioteki)
+- Swiper.js
+- @vueuse/motion
+- Vue Easy Lightbox
+---
+
+## Setup
+### Czego potrzebujesz:
+- Node.js
+- Node Package Manager (npm lub yarn)
+
+### Klonowanie repozytorium
+```bash
+git clone https://github.com/korniszonek/GiardDesign
+cd GiardDesign
+```
+### Instalacja bibliotek
+```bash
 npm install
 ```
-
-### Compile and Hot-Reload for Development
-
-```sh
+### Odpalenie
+```bash
 npm run dev
 ```
 
-### Type-Check, Compile and Minify for Production
+## Autorzy
+Projekt powstał w procesie rekrutacji dla agencji adRespect.pl
 
-```sh
-npm run build
-```
+Układ graficzny: agencja adRespect.pl
+Kod: Karol Korc
+
+
+

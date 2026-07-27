@@ -1,0 +1,55 @@
+.footer-section {
+    @apply w-full bg-[#111111] text-oferta-bg py-[60px] lg:py-[80px];
+}
+
+.footer-container {
+    @apply w-full max-w-[1240px] mx-auto px-6 lg:px-0 flex flex-col;
+}
+
+.footer-top {
+    @apply flex flex-col md:flex-row items-start md:items-center justify-between gap-6;
+}
+
+.footer-cta {
+    @apply flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-6;
+}
+
+.footer-cta-text {
+    @apply text-sm sm:text-base font-inter font-normal opacity-90;
+}
+
+.footer-btn {
+    @apply relative inline-flex items-center justify-center bg-brand-green text-oferta-bg px-7 py-3 rounded-full text-sm sm:text-base font-medium transition-all duration-300 hover:opacity-90 hover:-translate-y-1 cursor-pointer;
+}
+
+.footer-divider {
+    @apply border-t border-white/20 w-full my-[40px] lg:my-[48px];
+}
+
+.footer-middle {
+    @apply flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 text-sm sm:text-base font-normal;
+}
+
+.footer-links {
+    @apply flex flex-wrap gap-6 lg:gap-10 opacity-90 font-inter;
+}
+
+.footer-links a {
+    @apply hover:text-brand-green transition-colors duration-300;
+}
+
+.footer-contact {
+    @apply flex flex-col sm:flex-row gap-4 lg:gap-10 opacity-90 font-inter;
+}
+
+.footer-contact a {
+    @apply hover:text-brand-green transition-colors duration-300;
+}
+
+.footer-bottom {
+    @apply flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mt-[60px] lg:mt-[120px] text-xs sm:text-sm text-oferta-bg font-inter;
+}
+
+.footer-credits {
+    @apply flex items-center gap-1.5 text-xs sm:text-sm text-oferta-bg;
+}

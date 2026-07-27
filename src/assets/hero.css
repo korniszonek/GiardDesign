@@ -1,0 +1,98 @@
+.hero-section {
+    @apply h-[100dvh] bg-brand-bg relative overflow-hidden flex flex-col justify-center font-inter;
+    padding-top: 80px;
+}
+
+.hero-container {
+    @apply w-full h-full flex flex-col lg:grid lg:grid-cols-[55%_45%] items-stretch;
+}
+
+.hero-content {
+    @apply z-10 flex flex-col justify-center py-6 sm:py-10 lg:py-20 px-6 sm:px-12;
+}
+
+@media (min-width: 1024px) {
+    .hero-content {
+        padding-left: max(88px, calc((100vw - 1440px) / 2 + 88px));
+        padding-right: 64px;
+    }
+}
+
+.hero-title {
+    @apply text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-medium text-brand-dark leading-[1.12] tracking-tight mb-4 lg:mb-6 font-montserrat;
+}
+
+.hero-description {
+    @apply text-sm sm:text-base text-brand-dark/80 font-normal max-w-md mb-8 lg:mb-[72px] leading-relaxed;
+}
+
+.hero-actions {
+    @apply flex flex-wrap gap-4 lg:gap-[36px] items-center;
+}
+
+.hero-btn {
+    @apply inline-flex items-center gap-3 px-7 py-3.5 rounded-full font-normal text-sm md:text-base cursor-pointer;
+}
+
+.hero-btn-primary {
+    @apply bg-brand-green text-white shadow-sm font-inter transition-colors;
+}
+
+.hero-btn-secondary {
+    @apply border border-brand-green/40 text-brand-green hover:bg-brand-green/10 transition-colors;
+}
+
+.hero-btn-icon {
+    @apply w-4 h-4 transition-transform duration-300;
+}
+
+.hero-btn-secondary:hover .hero-btn-icon {
+    @apply translate-y-1;
+}
+
+.hero-visual {
+    @apply relative w-full flex-1 lg:flex-none lg:h-full overflow-hidden;
+}
+
+.hero-slide-image {
+    @apply w-full h-full object-cover object-center;
+}
+
+.hero-slider-nav {
+    @apply absolute bottom-0 right-0 bg-brand-bg flex items-center justify-center gap-6 px-8 py-6 z-20 bg-oferta-bg;
+}
+
+.hero-nav-btn {
+    @apply text-brand-dark hover:text-brand-green transition-colors p-1 cursor-pointer bg-oferta-bg;
+}
+
+.hero-nav-icon {
+    @apply w-6 h-6 stroke-[1.5];
+}
+
+/*animacja strzałki*/
+.hero-btn-secondary:hover .arrow-animated {
+    animation: drop-and-return 0.5s ease-in-out forwards;
+}
+
+@keyframes drop-and-return {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    30% {
+        transform: translateY(150%);
+        opacity: 0;
+    }
+
+    31% {
+        transform: translateY(-150%);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
